@@ -38,4 +38,6 @@ npx skills add akhy/agent-skills --list
 | [agent-friendly-cli](./agent-friendly-cli/SKILL.md) | Author or audit AI agent-friendly CLI tools — structured output, exit codes, idempotency, dry-run, and more |
 | [vikunja-vja](./vikunja-vja/SKILL.md) | Manage Vikunja tasks via VJA CLI — create, list, update, delete tasks, with assignment, priority, and labeling |
 | [glab-mr](./glab-mr/SKILL.md) | Reviews a GitLab Merge Request using glab CLI. Fetches MR metadata, checks out the branch, diffs the changes, and performs a thorough code review |
+| [gotify](./gotify/SKILL.md) | Send push notifications to Gotify apps on user confirmation requests, long-running task completion, or alerts |
+
 
